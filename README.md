@@ -40,3 +40,5 @@ repo ini sebelum rilis resmi diumumkan di halaman Releases.
 
 Flashing custom ROM berisiko bootloop dan menghilangkan garansi.
 Backup penuh (termasuk nvram/nvdata) wajib sebelum mencoba apa pun.
+
+Lihat juga: [Daftar fitur](docs/FITUR.md) dan [Keamanan: SELinux dan enkripsi](docs/KEAMANAN.md).
