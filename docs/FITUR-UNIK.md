@@ -55,3 +55,9 @@ Data pribadi disaring dulu sebelum kirim.
 ## Sudah direncanakan sebelumnya (juga pembeda)
 - Custom MAC Wi-Fi tembus sistem dari Pengaturan
 - Sakelar root ON / sembunyi / OFF dari Pengaturan
+
+## 9. Jaringan Ganda (permintaan Bang Mujer 2026-12-19)
+Wi-Fi dan data seluler aktif bersamaan dengan routing
+per aplikasi dan failover otomatis, plus hotspot Wi-Fi
+termasuk repeater dari Wi-Fi sumber bila driver Y91C
+mendukung STA+AP concurrency. Detail: docs/JARINGAN-GANDA.md
