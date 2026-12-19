@@ -1,0 +1,18 @@
+# Firmware dan backup perangkat — JANGAN pernah di-commit
+*.img
+*.bin
+scatter*.txt
+nvram*
+nvdata*
+userdata*
+persist*
+proinfo*
+
+# Hasil build
+out/
+*.zip
+*.tar
+*.tar.md5
+
+# Lainnya
+.DS_Store
