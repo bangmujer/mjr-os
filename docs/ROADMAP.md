@@ -32,5 +32,5 @@
 ## Keputusan yang masih terbuka
 - Lisensi repo
 - Daftar aplikasi bawaan final
-- Wallpaper dan bootanimation final
+- Bootanimation final (wallpaper 1.0 Fajar sudah dipilih Bang Mujer 2026-12-19: branding/wallpaper-fajar-720x1520.png)
 - Tanggal cuti dan PC yang tersedia (Windows/Linux)
