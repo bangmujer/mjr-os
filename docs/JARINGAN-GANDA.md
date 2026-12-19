@@ -45,3 +45,11 @@ Bila driver tidak mendukung, fallback:
 - Hotspot dari data sambil Wi-Fi tetap untuk HP sendiri
   (routing terpisah), atau
 - USB/Bluetooth tethering dari Wi-Fi
+
+## Keputusan Bang Mujer 2026-12-19
+Fallback di atas bukan cadangan kelas dua: hotspot dari data
+sambil Wi-Fi tetap dipakai HP sendiri, dan tethering
+USB/Bluetooth dari Wi-Fi, adalah fitur dasar yang wajib ada.
+Repeater Wi-Fi-ke-Wi-Fi adalah bonus bila driver mendukung.
+Jadi apa pun hasil tes driver pas cuti, pengguna tetap dapat
+hotspot dan koneksi ganda yang jalan.
